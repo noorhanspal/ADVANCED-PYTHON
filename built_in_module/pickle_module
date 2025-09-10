@@ -1,0 +1,16 @@
+import pickle
+
+# Example object (dictionary)
+student = {"name": "Noor", "age": 21, "course": "Python"}
+
+# 1. Serialize (save to file)
+with open("student.pkl", "wb") as file:
+    pickle.dump(student, file)
+
+print("✅ Data pickled into student.pkl")
+
+# 2. Deserialize (load from file)
+with open("student.pkl", "rb") as file:
+    loaded_student = pickle.load(file)
+
+print("📂 Loaded Object:", loaded_student)

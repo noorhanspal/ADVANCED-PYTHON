@@ -1,0 +1,10 @@
+{
+    "name": "Noor",
+    "age": 21,
+    "skills": [
+        "Python",
+        "Django",
+        "SQL"
+    ],
+    "is_placed": false
+}
